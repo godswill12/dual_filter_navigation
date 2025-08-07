@@ -1,0 +1,9 @@
+Metric,Value,Unit
+Mean EKF linear velocity error,0.014425235222657233,m/s
+Mean EKF angular velocity error,0.046000133902415384,rad/s
+Mean EIF linear velocity error,0.0097147729751395,m/s
+Mean EIF angular velocity error,0.0252639132441751,rad/s
+RMSE EKF linear velocity,0.02074581241033148,m/s
+RMSE EKF angular velocity,0.0845234755245552,rad/s
+RMSE EIF linear velocity,0.016668553587606744,m/s
+RMSE EIF angular velocity,0.04601474271144646,rad/s

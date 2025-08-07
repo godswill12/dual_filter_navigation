@@ -1,0 +1,14 @@
+<launch >
+  <node
+    pkg="robot_localization"
+    exec="ekf_node"
+    name="ekf_filter_node"
+    output="screen">
+    
+    <!-- Load parameters from ekf.yaml -->
+    <param from="/ros_ws/src/kalman_filter_turtlebot/config/ekf.yaml" />
+
+    <!-- Remap topics -->
+    <remap from="/odometry/filtered" to="/odom_filtered"/>
+  </node>
+</launch>
